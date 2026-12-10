@@ -8,7 +8,7 @@ on:
 
 jobs:
   follow-user:
-    runs-on: lameduse-runners
+    runs-on: ubuntu-24.04
     steps:
       - name: Follow user
         uses: okp4/follow-contributor-action@v1.0.0

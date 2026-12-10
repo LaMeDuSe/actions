@@ -20,13 +20,13 @@ concurrency:
 
 jobs:
   build-skip:
-    runs-on: lameduse-runners
+    runs-on: ubuntu-24.04
     steps:
       - name: Hello build
         run: echo "Hello Build"
   status-check:
     name: Build
-    runs-on: lameduse-runners
+    runs-on: ubuntu-24.04
     needs:
       - build-skip
     if: success()
