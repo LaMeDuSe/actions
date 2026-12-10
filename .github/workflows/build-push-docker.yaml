@@ -41,9 +41,12 @@ jobs:
       fail-fast: false
       matrix:
         context: ${{ fromJson(inputs.DIRECTORIES) }}
+    # The image goes to our own registry with its own credentials (secrets
+    # below): the GITHUB_TOKEN only needs to read the repository. Asking for
+    # packages: write made the job fail at startup in repos whose token is
+    # limited to read.
     permissions:
       contents: read
-      packages: write
 
     steps:
       - name: Checkout repository

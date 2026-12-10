@@ -24,7 +24,7 @@ jobs:
     secrets: inherit
   status-check:
     name: Lint
-    runs-on: lameduse-runners
+    runs-on: ubuntu-24.04
     needs:
       - lint
     if: success()
